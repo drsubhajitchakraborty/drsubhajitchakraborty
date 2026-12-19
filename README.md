@@ -18,15 +18,16 @@ Two years as a software developer, then a move into AI. I build AI-powered produ
 
 I am an AI / ML engineer based in Kolkata, India. I started as a **software developer** writing Node.js APIs and web platforms, and from 2023 I moved step by step into **AI**: first adding machine learning and computer vision to the products I was building, then working with large language models, retrieval (RAG) and chatbots.
 
-Today I work at **UnPay** on a suite of 15 multi-tenant FinTech products (payouts, lending and KYC), where AI meets regulated, high-stakes workflows.
+Today I work at **UnPay** on a suite of 15 multi-tenant FinTech SaaS products (Payout, Lending, KYC, HRMS, Drive and more), where AI meets regulated, high-stakes workflows.
 
 What I focus on:
 
 - **LLM applications**: chatbots and assistants built on OpenAI, Claude and Gemini APIs
 - **RAG**: retrieval pipelines on top of vector databases
-- **Computer vision**: OCR and face matching for identity and KYC flows
+- **Computer vision**: AI face matching for identity and KYC flows
 - **Machine learning and deep learning**: model training and evaluation with scikit-learn, PyTorch and TensorFlow
-- **Production engineering**: the APIs, databases and cloud servers that carry AI features to real users
+- **Production engineering**: microservices, real-time systems with WebSockets, and the APIs, databases and cloud servers that carry AI features to real users
+- **Security**: encryption keys and API secrets managed with AWS KMS and Google Cloud KMS at UnPay
 
 ## My journey
 
@@ -57,7 +58,7 @@ LLM APIs · RAG · Vector databases · Computer vision (OCR, face matching) · M
 **Backend and integrations**
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,graphql&theme=light)
-&nbsp;Node.js · Express.js · Fastify · REST APIs · GraphQL · Microservices · WhatsApp Business API · Meta Graph API · Passkeys · TOTP · JWT · OAuth · Protean KYC
+&nbsp;Node.js · Express.js · Fastify · REST APIs · GraphQL · Microservices · WebSockets · WhatsApp Business API · Meta Graph API · Passkeys · TOTP · JWT · OAuth · Protean KYC
 
 **Frontend**
 
@@ -71,36 +72,47 @@ LLM APIs · RAG · Vector databases · Computer vision (OCR, face matching) · M
 **Cloud and DevOps**
 
 ![Cloud](https://skillicons.dev/icons?i=aws,gcp,docker&theme=light)
-&nbsp;AWS · Google Cloud Platform · Docker · Server management
+&nbsp;AWS · AWS KMS · Google Cloud Platform · Google Cloud KMS · Docker · Server management
 
 ## Selected projects
 
-### AI-powered products (2023 – present)
+### AI and IoT products (2023 – present)
 
 | Project | What it is | Tech |
 |---|---|---|
-| **KYC OS** | AI-based KYC platform for identity verification, part of the UnPay product suite | Python · Computer vision · Node.js |
-| **UnPay Operating Systems** | 15 multi-tenant FinTech SaaS products (Payout, Lending, KYC) with admin and merchant panels | Node.js · React.js |
-| **Stadium Setu** | Online stadium booking system with an AI chatbot | LLM · Node.js · React.js |
-| **Package-15** | Tunnel-management IoT platform that brings site data into one web application, with machine-learning analysis of sensor data | Python · ML · Node.js · React.js · MySQL |
-| **Tridyota** | E-commerce platform for electrical products with an AI chatbot and smart product search | LLM · Node.js · Express.js |
-| **HomeScouts** | Property platform where clients post properties and users find services. Includes an AI chatbot, AI-based property search and anonymous chat between users; every API built from scratch | LLM · AI search · Node.js · MongoDB · REST |
+| **KYC OS** | AI-based KYC system: face matching and end-to-end identity verification, part of UnPay Operating Systems | MongoDB · Express · React · Node.js · AI |
+| **UnPay Operating Systems** | 15 multi-tenant FinTech SaaS products: Payout, Lending (a complete loan-management system), KYC, HRMS, Drive and more, with admin and merchant panels | Node.js · React.js · Microservices · AWS KMS · Google Cloud KMS |
+| **Stadium Setu** | Stadium online booking system with an anonymous AI chatbot | Python · React.js · WebSockets |
+| **Package-15** | Tunnel-management IoT platform with a Node.js back end, React.js front end and MySQL database | Node.js · React.js · MySQL · WebSockets |
+| **Tridyota** | E-commerce platform for electrical products, with an AI chatbot and smart product search | Node.js · Express.js · LLM · Microservices |
+| **HomeScouts** | Property platform with accounts, service listings, client property posting and admin control, with an AI chatbot, AI-based search, anonymous chat and every API built from scratch | Node.js · MongoDB · LLM · WebSockets |
 
 ### Where I started: software development (2021 – 2022)
 
 | Project | What it is | Tech |
 |---|---|---|
-| **AlChemyWorks** | Campaign-management platform with email and brand management | Node.js |
+| **AlChemyWorks** | Campaign-management platform with email and brand management | Node.js · Microservices |
 | **Traders Platform** | Multi-vendor, multi-language marketplace | Magento 2.4 · PHP · MySQL |
-| **Lethustock Service** | APIs for registration, login, picture upload, admin profile and password reset | Node.js · REST |
-| **UCrowed Services** | Social-network APIs: registration, login, and adding, rejecting and searching friends | Node.js · REST |
+| **Lethustock Service** | APIs for registration, login, picture upload, admin profile and password reset | Node.js · REST APIs · Microservices |
+| **UCrowed Services** | Social-network APIs: registration, login, and adding, rejecting and searching friends | Node.js · REST APIs · Microservices |
 
 Case studies for the work above are on the [portfolio](https://drsubhajitchakraborty.github.io/projects.html).
 
+## Research, books and teaching
+
+- **Research:** *Heart Disease Prediction Using Machine Learning Algorithms: Performance Analysis*, IRJMETS, 2024 ([DOI 10.56726/IRJMETS59328](https://doi.org/10.56726/IRJMETS59328))
+- **Books:** *INFINITE SPLENDORS: An Ode to Kolkata's Vibrant Spirit* (Amazon Kindle, December 2026); *THE WORLD, SIGNED.* (Amazon Kindle, November 2026); *FUNDAMENTALS OF COMPUTER* (textbook, 2022)
+- **Teaching:** nearly 16 years of mathematics and computer science, from Class 11–12 (CBSE, ISC, WBCHSE) to BCA, B.Sc, B.Tech, MCA, M.Sc and M.Tech, and online training in Node.js, MERN, React.js, Python and cloud computing
+
 ## Education
 
+- **M.Sc, Mathematics**, Mangalayatan University (2026 – 2028, pursuing)
 - **M.Sc, Computer Science**, The University of Burdwan (2022 – 2024)
 - **B.Sc (Hons), Computer Science**, University of Calcutta (2013 – 2019)
+
+## Certifications
+
+NPTEL (Elite): Fundamentals of Generative AI and Large Language Models, Mathematical Foundations of Generative AI, Google Cloud Computing Foundations, Cloud Computing · Python Programming (St. Xavier's College, Kolkata) · NodeJS: The Complete Guide (Udemy)
 
 ## Get in touch
 
