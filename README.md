@@ -2,9 +2,9 @@
 
 # Subhajit Chakraborty
 
-### Software Engineer · Node.js · Full-stack · FinTech
+### AI / ML Engineer · LLMs · Computer Vision · FinTech
 
-Building secure, multi-tenant backend systems and the web apps on top of them.
+Two years as a software developer, then a move into AI. I build AI-powered products on top of solid backend engineering.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-drsubhajitchakraborty.github.io-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://drsubhajitchakraborty.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/drsubhajitchakraborty/)
@@ -16,32 +16,52 @@ Building secure, multi-tenant backend systems and the web apps on top of them.
 
 ## About
 
-I am a software engineer based in Kolkata, India. I work mostly on **Node.js back ends**, REST APIs, databases and cloud servers, and I build the React front ends that sit on top of them. Since 2026 I have been at **UnPay**, working on a suite of 15 multi-tenant FinTech SaaS products covering payouts, lending and KYC.
+I am an AI / ML engineer based in Kolkata, India. I started as a **software developer** writing Node.js APIs and web platforms, and from 2023 I moved step by step into **AI**: first adding machine learning and computer vision to the products I was building, then working with large language models, retrieval (RAG) and chatbots.
 
-- Designing and shipping REST and GraphQL APIs
-- Multi-tenant SaaS architecture with admin and merchant panels
-- Authentication and security: Passkeys, TOTP, JWT and OAuth
-- Third-party integrations: WhatsApp Business API, Meta Graph API and KYC providers
-- Deploying and managing servers on AWS and Google Cloud, with Docker
+Today I work at **UnPay** on a suite of 15 multi-tenant FinTech products (payouts, lending and KYC), where AI meets regulated, high-stakes workflows.
 
-## Currently
+What I focus on:
 
-| | |
-|---|---|
-| **Role** | Software Engineer at **UnPay**, Kolkata (since Feb 2026) |
-| **Working on** | Full-stack development and server management across the UnPay Operating Systems suite |
-| **Open to** | Backend and full-stack engineering roles, and freelance projects |
+- **LLM applications**: chatbots and assistants built on OpenAI, Claude and Gemini APIs
+- **RAG**: retrieval pipelines on top of vector databases
+- **Computer vision**: OCR and face matching for identity and KYC flows
+- **Machine learning and deep learning**: model training and evaluation with scikit-learn, PyTorch and TensorFlow
+- **Production engineering**: the APIs, databases and cloud servers that carry AI features to real users
+
+## My journey
+
+| Phase | Years | Where | Focus |
+|---|---|---|---|
+| **Software development** | 2021 – 2023 | Brainium Information Technologies, Navigators Software | REST APIs, Node.js back ends, a Magento marketplace, a campaign-management platform |
+| **Moving into AI** | 2023 – 2025 | Artificial Mind & Intelligence Technology, Webskitters | Node.js and MongoDB platforms for IoT, e-commerce and real estate, then growing into machine learning, computer vision and LLM features such as chatbots and AI-based search |
+| **AI engineering** | 2026 – present | UnPay, Kolkata | AI-driven FinTech: KYC, payouts and lending products across 15 multi-tenant SaaS products |
 
 ## Tech stack
 
-**Backend**
+**AI and machine learning**
 
-![Node.js](https://skillicons.dev/icons?i=nodejs,express,graphql&theme=light)
-&nbsp;Node.js · Express.js · Fastify · REST APIs · GraphQL · Microservices
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+LLM APIs · RAG · Vector databases · Computer vision (OCR, face matching) · Machine learning · Deep learning
+
+**Languages**
+
+![Python](https://skillicons.dev/icons?i=py,js,ts,c,cpp,java&theme=light)
+
+**Backend and integrations**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express,graphql&theme=light)
+&nbsp;Node.js · Express.js · Fastify · REST APIs · GraphQL · Microservices · WhatsApp Business API · Meta Graph API · Passkeys · TOTP · JWT · OAuth · Protean KYC
 
 **Frontend**
 
-![Frontend](https://skillicons.dev/icons?i=react,js,ts,jquery,html,css&theme=light)
+![Frontend](https://skillicons.dev/icons?i=react,html,css,jquery&theme=light)
 
 **Databases**
 
@@ -53,38 +73,29 @@ I am a software engineer based in Kolkata, India. I work mostly on **Node.js bac
 ![Cloud](https://skillicons.dev/icons?i=aws,gcp,docker&theme=light)
 &nbsp;AWS · Google Cloud Platform · Docker · Server management
 
-**Languages**
+## Selected projects
 
-![Languages](https://skillicons.dev/icons?i=js,ts,py,c,cpp,java&theme=light)
+### AI-powered products (2023 – present)
 
-**Integrations and security**
-
-WhatsApp Business API · Facebook / Meta Graph API · Passkeys · TOTP · JWT · OAuth · Protean KYC · third-party REST APIs
-
-## Experience
-
-| Period | Role | Company | What I built |
-|---|---|---|---|
-| Feb 2026 – present | Software Engineer | **UnPay**, Kolkata | Full-stack development and server management across UnPay Operating Systems, a suite of 15 multi-tenant FinTech SaaS products including payouts, lending and KYC |
-| Feb 2025 – May 2025 | Software Developer | **Webskitters Technology Solutions** | Software development in an on-site product team |
-| Dec 2022 – Feb 2025 | Software Developer | **Artificial Mind & Intelligence Technology** | Node.js and MongoDB on IoT, e-commerce and real-estate platforms (remote) |
-| Jul 2022 – Nov 2022 | Software Developer | **Navigators Software** | Node.js development on a campaign-management platform |
-| Aug 2021 – Jun 2022 | Software Developer | **Brainium Information Technologies** | APIs and a Magento 2.4 multi-vendor, multi-language marketplace |
-
-## Selected work
-
-| Project | What it is | Stack |
+| Project | What it is | Tech |
 |---|---|---|
+| **KYC OS** | AI-based KYC platform for identity verification, part of the UnPay product suite | Python · Computer vision · Node.js |
 | **UnPay Operating Systems** | 15 multi-tenant FinTech SaaS products (Payout, Lending, KYC) with admin and merchant panels | Node.js · React.js |
-| **Package-15** | Tunnel-management IoT platform that brings site data into one web application | Node.js · React.js · MySQL |
-| **Tridyota** | E-commerce platform for electrical products: catalogue, ordering and admin management | Node.js · Express.js |
-| **HomeScouts** | Property platform where clients post properties and users find services; every API built from scratch | Node.js · MongoDB · REST |
+| **Stadium Setu** | Online stadium booking system with an AI chatbot | LLM · Node.js · React.js |
+| **Package-15** | Tunnel-management IoT platform that brings site data into one web application, with machine-learning analysis of sensor data | Python · ML · Node.js · React.js · MySQL |
+| **Tridyota** | E-commerce platform for electrical products with an AI chatbot and smart product search | LLM · Node.js · Express.js |
+| **HomeScouts** | Property platform where clients post properties and users find services. Includes an AI chatbot, AI-based property search and anonymous chat between users; every API built from scratch | LLM · AI search · Node.js · MongoDB · REST |
+
+### Where I started: software development (2021 – 2022)
+
+| Project | What it is | Tech |
+|---|---|---|
 | **AlChemyWorks** | Campaign-management platform with email and brand management | Node.js |
 | **Traders Platform** | Multi-vendor, multi-language marketplace | Magento 2.4 · PHP · MySQL |
 | **Lethustock Service** | APIs for registration, login, picture upload, admin profile and password reset | Node.js · REST |
 | **UCrowed Services** | Social-network APIs: registration, login, and adding, rejecting and searching friends | Node.js · REST |
 
-Case studies for each project are on the [portfolio](https://drsubhajitchakraborty.github.io/projects.html).
+Case studies for the work above are on the [portfolio](https://drsubhajitchakraborty.github.io/projects.html).
 
 ## Education
 
@@ -92,6 +103,8 @@ Case studies for each project are on the [portfolio](https://drsubhajitchakrabor
 - **B.Sc (Hons), Computer Science**, University of Calcutta (2013 – 2019)
 
 ## Get in touch
+
+I am open to **AI / ML engineering roles** and AI projects.
 
 The quickest way to reach me is email: **dr.subhajitchakraborty@gmail.com**
 
