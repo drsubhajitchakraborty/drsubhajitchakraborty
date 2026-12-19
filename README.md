@@ -100,9 +100,34 @@ Case studies for the work above are on the [portfolio](https://drsubhajitchakrab
 
 ## Research, books and teaching
 
-- **Research:** *Heart Disease Prediction Using Machine Learning Algorithms: Performance Analysis*, IRJMETS, 2024 ([DOI 10.56726/IRJMETS59328](https://doi.org/10.56726/IRJMETS59328))
-- **Books:** *INFINITE SPLENDORS: An Ode to Kolkata's Vibrant Spirit* (Amazon Kindle, December 2026); *THE WORLD, SIGNED.* (Amazon Kindle, November 2026); *FUNDAMENTALS OF COMPUTER* (textbook, 2022)
-- **Teaching:** nearly 16 years of mathematics and computer science, from Class 11–12 (CBSE, ISC, WBCHSE) to BCA, B.Sc, B.Tech, MCA, M.Sc and M.Tech, and online training in Node.js, MERN, React.js, Python and cloud computing
+### Research
+
+- **Heart Disease Prediction Using Machine Learning Algorithms: Performance Analysis** (2024)
+  - Journal: International Research Journal of Modernization in Engineering, Technology and Science (IRJMETS), Vol. 6, Issue 6
+  - DOI: [10.56726/IRJMETS59328](https://doi.org/10.56726/IRJMETS59328)
+
+### Books
+
+- **INFINITE SPLENDORS: An Ode to Kolkata's Vibrant Spirit** (December 2026)
+  - Format: illustrated book, Amazon Kindle
+  - Subject: Kolkata's history, heritage, culture, festivals and food
+  - Details: more than 200 photographs
+- **THE WORLD, SIGNED.** (November 2026)
+  - Format: Amazon Kindle eBook
+  - Subject: the stories behind 195 national flags, with history, symbolism and flag protocols
+  - Details: organised by continent, with glossary, bibliography and country index
+- **FUNDAMENTALS OF COMPUTER** (April 2022)
+  - Format: textbook, paperback, 337 pages, 15 chapters
+  - Subject: how computers work, number systems, Boolean algebra, logic gates, Karnaugh maps
+  - Details: ISBN 978-9355936844; for school, college, BCA, B.Sc and diploma students
+
+### Teaching
+
+- Nearly 16 years of teaching mathematics and computer science
+  - Class 11–12: CBSE, ISC, WBCHSE
+  - Undergraduate and postgraduate: BCA, B.Sc, B.Tech, MCA, M.Sc, M.Tech
+- Online training
+  - Node.js, MERN stack, React.js, Python, cloud computing
 
 ## Education
 
@@ -112,7 +137,27 @@ Case studies for the work above are on the [portfolio](https://drsubhajitchakrab
 
 ## Certifications
 
-NPTEL (Elite): Fundamentals of Generative AI and Large Language Models, Mathematical Foundations of Generative AI, Google Cloud Computing Foundations, Cloud Computing · Python Programming (St. Xavier's College, Kolkata) · NodeJS: The Complete Guide (Udemy)
+- **Fundamentals of Generative AI and Large Language Models: Theory and Practice** (2026)
+  - Issuer: NPTEL
+  - Course code: noc26-cs95, Jul–Dec 2026
+  - Result: Elite, 70%
+- **Mathematical Foundations of Generative AI** (2026)
+  - Issuer: NPTEL
+  - Course code: noc26-cs97, Jul–Dec 2026
+  - Result: Elite, 72%
+- **Python Programming** (2025)
+  - Issuer: St. Xavier's College (Autonomous), Kolkata
+- **Google Cloud Computing Foundations** (2024)
+  - Issuer: NPTEL
+  - Course code: noc24-cs131, Jul–Dec 2024
+  - Result: Elite, 72%
+- **Cloud Computing** (2024)
+  - Issuer: NPTEL, IIT Kharagpur
+  - Course code: noc24-cs118, Jul–Dec 2024
+  - Result: Elite, 67%
+- **NodeJS: The Complete Guide** (2023)
+  - Issuer: Udemy
+  - Topics: MVC, REST APIs, GraphQL
 
 ## Get in touch
 
