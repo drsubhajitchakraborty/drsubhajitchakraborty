@@ -16,7 +16,7 @@ Two years as a software developer, then a move into AI. I build AI-powered produ
 
 ## About
 
-I am an AI / ML engineer based in Kolkata, India. I started as a **software developer** writing Node.js APIs and web platforms, and from 2023 I moved step by step into **AI**: first adding machine learning and computer vision to the products I was building, then working with large language models, retrieval (RAG) and chatbots.
+I am an AI / ML engineer based in Kolkata, India. I started as a **software developer** writing Node.js APIs and web platforms, and from 2023 I moved step by step into **AI**: first adding chatbots and AI-based search to the products I was building, then working with large language models and retrieval (RAG).
 
 Today I work at **UnPay** on a suite of 15 multi-tenant FinTech SaaS products (Payout, Lending, KYC, HRMS, Drive and more), where AI meets regulated, high-stakes workflows.
 
@@ -34,7 +34,7 @@ What I focus on:
 | Phase | Years | Where | Focus |
 |---|---|---|---|
 | **Software development** | 2021 – 2023 | Brainium Information Technologies, Navigators Software | REST APIs, Node.js back ends, a Magento marketplace, a campaign-management platform |
-| **Moving into AI** | 2023 – 2025 | Artificial Mind & Intelligence Technology, Webskitters | Node.js and MongoDB platforms for IoT, e-commerce and real estate, then growing into machine learning, computer vision and LLM features such as chatbots and AI-based search |
+| **Moving into AI** | 2023 – 2025 | Artificial Mind & Intelligence Technology, Webskitters | Node.js and MongoDB platforms for IoT, e-commerce and real estate, then adding AI features such as chatbots, AI-based search and anonymous chat |
 | **AI engineering** | 2026 – present | UnPay, Kolkata | AI-driven FinTech: KYC, payouts and lending products across 15 multi-tenant SaaS products |
 
 ## Tech stack
@@ -73,6 +73,11 @@ LLM APIs · RAG · Vector databases · Computer vision (OCR, face matching) · M
 
 ![Cloud](https://skillicons.dev/icons?i=aws,gcp,docker&theme=light)
 &nbsp;AWS · AWS KMS · Google Cloud Platform · Google Cloud KMS · Docker · Server management
+
+**Tools**
+
+![Tools](https://skillicons.dev/icons?i=git,github,gitlab,postman,docker&theme=light)
+&nbsp;Git · GitHub · GitLab · Postman · Swagger
 
 ## Selected projects
 
